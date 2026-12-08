@@ -1,0 +1,429 @@
+--FGR4b0Es8.mp4 Anomaly 360 570
+-68OdTuvK-o.mp4 Normal -1 -1
+-6FMWUy5H9U.mp4 Anomaly 2130 2340 2490 2820
+-7wFshKcTpg.mp4 Normal -1 -1
+0-iMnga1aRc.mp4 Normal -1 -1
+02J2MZbhChM.mp4 Anomaly 0 90
+06KFuNfg3gM.mp4 Anomaly 0 1050 1200 2070
+07AcRaxknlU.mp4 Anomaly 60 450 60 450
+07FzyU3ohWE.mp4 Anomaly 240 390
+0AKCJU7GYI8.mp4 Anomaly 1290 5580
+0AXUDMHo-v4.mp4 Anomaly 0 1830
+0EYCXELvdAI.mp4 Anomaly 0 480
+0IZCDHdP1u4.mp4 Normal -1 -1
+0JJOUgpSROc.mp4 Anomaly 0 150
+0LPcSG6R7TM.mp4 Normal -1 -1
+0NcqJc3W6JA.mp4 Normal -1 -1
+0Su1UsjuH10.mp4 Normal -1 -1
+0YllpFdCemc.mp4 Anomaly 30 510
+0fDTAoy8VRs.mp4 Normal -1 -1
+0ji1SG7MEC8.mp4 Anomaly 0 450
+0l1olLjOo0U.mp4 Anomaly 0 270 0 270
+0wQT5o35Ywc.mp4 Anomaly 150 510
+0z0C7XiXKY0.mp4 Anomaly 0 960
+17yV62mq2_Q.mp4 Anomaly 0 90 210 390 540 570 0 90 210 390 540 570
+1BHAiCFdbCU.mp4 Anomaly 0 210
+1CYc4Mh8ek8.mp4 Anomaly 150 6270
+1HlymIJW-go.mp4 Anomaly 420 690
+1IUHObDkLZE.mp4 Anomaly 120 180
+1L44GhBtDtQ.mp4 Normal -1 -1
+1LZkngn9G4I.mp4 Normal -1 -1
+1OMyHI7RUE8.mp4 Anomaly 0 2370
+1S1W_dnw0Xo.mp4 Anomaly 0 750
+1SlKvH-cNKA.mp4 Anomaly 150 540
+1UZ4fNNJO6k.mp4 Normal -1 -1
+1V-Clg7pLPo.mp4 Normal -1 -1
+1_0Z5TJ14Hs.mp4 Normal -1 -1
+1fZj2Z3lAfc.mp4 Normal -1 -1
+1iFLaUApvLU.mp4 Normal -1 -1
+1j08z_9fJ9k.mp4 Anomaly 2100 3000
+1nYZJGFHpOc.mp4 Anomaly 0 1020
+1u02lyBZfyo.mp4 Anomaly 0 810 900 1050
+1w8WF3x4EHw.mp4 Normal -1 -1
+1z2N1HK7khM.mp4 Normal -1 -1
+2-IU2a_vTmA.mp4 Anomaly 0 60 300 330 660 810
+22-mM-OaaJ8.mp4 Anomaly 3960 4080
+2CHIv84v2yg.mp4 Anomaly 210 780 1020 1200 1620 1890 3990 4170 5040 5610 6840 7140 2100 2370 5760 6030
+2FYWKjksDOg.mp4 Anomaly 0 330
+2Hgkz2TvPBk.mp4 Anomaly 390 480
+2LXduUhRZss.mp4 Anomaly 750 1140 1290 1560
+2NmsRkIlhyc.mp4 Anomaly 270 360
+2QoLKEF_gQk.mp4 Anomaly 120 270 330 420 540 840
+2WZhliWmTEM.mp4 Normal -1 -1
+2XZz-Ddu8cI.mp4 Anomaly 0 270 1590 2100
+2a56gItK3_g.mp4 Anomaly 90 270
+2a6qCUdSVQE.mp4 Normal -1 -1
+2azLU6SDxnI.mp4 Anomaly 0 240
+2cKhAvIva54.mp4 Anomaly 0 480
+2cx9z3QmjkQ.mp4 Anomaly 0 240
+2dW39XhdKhM.mp4 Anomaly 120 330
+2iceniei-rM.mp4 Anomaly 0 360
+2jgDhf4cPF8.mp4 Anomaly 90 150 270 330 600 690
+2wvYdV1WI3k.mp4 Anomaly 120 270 1800 2040
+30_b22TVY7s.mp4 Normal -1 -1
+31nMcLeoj10.mp4 Anomaly 0 1290
+359lXOjV8R4.mp4 Normal -1 -1
+37FC7Fu0AtM.mp4 Normal -1 -1
+37Hhu-vswx0.mp4 Anomaly 240 750 1410 1470
+3BFUq4sYYKk.mp4 Normal -1 -1
+3EFcQRHu36c.mp4 Normal -1 -1
+3J66nTs7Z_0.mp4 Anomaly 210 300
+3Rscm6Of4Bg.mp4 Anomaly 120 300 960 1200
+3VsLeUtXvxk.mp4 Anomaly 690 1140
+3XKO31QUqBw.mp4 Normal -1 -1
+3XVd2kgSnCE.mp4 Normal -1 -1
+3flaHtqyOE8.mp4 Normal -1 -1
+3gewgrRD8FM.mp4 Anomaly 90 2460
+3in7uF5cKEk.mp4 Anomaly 0 300
+3xTrAH7wyYo.mp4 Anomaly 180 3510
+3xgOtHh0Ceo.mp4 Anomaly 300 7980
+4Hd_qTtDWTU.mp4 Normal -1 -1
+4XBOm-C27UQ.mp4 Anomaly 30 240
+4Y4sNZ2qqYo.mp4 Anomaly 0 360
+4_CCKrtkRhY.mp4 Normal -1 -1
+4ct4O4Yg52Y.mp4 Anomaly 0 300
+4fNdTvGMYbE.mp4 Anomaly 0 30 240 270 1410 1410
+4fagkoLI-Dc.mp4 Normal -1 -1
+4fbRDOSNDus.mp4 Anomaly 0 240
+4mazTjesEhw.mp4 Anomaly 90 150 390 420 450 510
+4uN6uiCYQu0.mp4 Normal -1 -1
+4xyDvuy5r7M.mp4 Anomaly 210 390 660 840
+57Bcx-GC11c.mp4 Anomaly 2400 2490 2520 2580 2580 2610 2640 2670
+5A72cMj_-so.mp4 Normal -1 -1
+5ChTHP6SWPg.mp4 Normal -1 -1
+5QlboIRQq6Y.mp4 Anomaly 0 60 330 360
+5WhyuNbfoWQ.mp4 Normal -1 -1
+5i6vCbyVqNE.mp4 Anomaly 120 180
+5m6cZxZtYqE.mp4 Anomaly 0 120
+5opD6rcd0VE.mp4 Anomaly 0 330
+5qsHU88dwuI.mp4 Anomaly 0 690
+5rYvcBsP6Z8.mp4 Anomaly 0 120 240 420 1830 1980
+5sRDJW9wb-c.mp4 Anomaly 90 450 90 450
+5sSB7LJHQiE.mp4 Anomaly 0 2340
+5uAc9MK9xFE.mp4 Normal -1 -1
+6-SXJSUN0m8.mp4 Anomaly 0 1830 1980 3000
+60V7LAqeSr0.mp4 Normal -1 -1
+68NjzG0UTQc.mp4 Normal -1 -1
+68kuk_YOGNE.mp4 Normal -1 -1
+6F2mg6c_A_c.mp4 Anomaly 180 270
+6J2FUmel49w.mp4 Anomaly 0 120
+6NStXrez7w8.mp4 Anomaly 0 1320
+6NgqAGJcGtk.mp4 Normal -1 -1
+6PRTaaIbh8g.mp4 Anomaly 0 540
+6Rw5BS-39I0.mp4 Anomaly 0 180 240 330
+6WWDawBiafM.mp4 Anomaly 0 150
+6__YHlAP9WU.mp4 Normal -1 -1
+6k2YGE-qhyc.mp4 Anomaly 0 30
+6packgAXHL8.mp4 Anomaly 0 2820
+6qwXVq2vmnk.mp4 Anomaly 30 420 120 420
+6st7EjTOHEE.mp4 Anomaly 150 330
+6xgqP2uv5IA.mp4 Anomaly 660 780 1020 1110 1230 1440 1590 1680 2370 2700 3330 3420
+6zTwk2hsaUw.mp4 Normal -1 -1
+71VKGad9hHg.mp4 Normal -1 -1
+72tTP2YJNHo.mp4 Normal -1 -1
+75sX2f-ZRG0.mp4 Anomaly 420 1290
+7GY7ew-nt8k.mp4 Anomaly 0 450
+7Nsu7GLZfgw.mp4 Anomaly 0 780
+7Qu3TVlhTlA.mp4 Anomaly 120 1200
+7RaBEQxVEa0.mp4 Anomaly 330 600
+7VRJyN5fsoY.mp4 Anomaly 330 660
+7Y0wJ3MM2iE.mp4 Anomaly 510 780
+7a0Lxkcgtoc.mp4 Anomaly 0 1140
+7dTHAWZDKqA.mp4 Anomaly 0 960
+7fCQwPnGqxc.mp4 Normal -1 -1
+7pAexSgvxU0.mp4 Anomaly 0 60 240 330
+7xAgg1gHq-c.mp4 Normal -1 -1
+8-fz5pWExAY.mp4 Anomaly 0 570
+8BCrlxOiZnc.mp4 Anomaly 1080 1380
+8HZoYF7oprs.mp4 Normal -1 -1
+8HzukN6qu8s.mp4 Normal -1 -1
+8UzSJBUt1dE.mp4 Anomaly 390 510
+8_bFnK9BVWQ.mp4 Normal -1 -1
+8gsnlkBZyl4.mp4 Anomaly 0 360
+8p772m4l8EM.mp4 Anomaly 120 150
+8ujWB3Gv4b4.mp4 Anomaly 0 360
+8w6PKpjuelA.mp4 Normal -1 -1
+8wT9-jRRauM.mp4 Normal -1 -1
+9-mSjrjYH84.mp4 Anomaly 0 60 90 210
+9B6p-fQDreU.mp4 Anomaly 0 180 480 1050
+9IZtB-cz3CU.mp4 Normal -1 -1
+9RKx5ksSW2M.mp4 Anomaly 0 1080
+9X_u_hKID84.mp4 Normal -1 -1
+9aNqGHSwn4Q.mp4 Anomaly 0 690
+9mMpqscS2bA.mp4 Normal -1 -1
+9sRH9tke0rU.mp4 Normal -1 -1
+9u4PNen5PGA.mp4 Anomaly 60 120
+A4v72mKPhGw.mp4 Anomaly 0 750
+ABKdEs2Wirs.mp4 Normal -1 -1
+ACjnAPqboeI.mp4 Anomaly 120 180 180 180
+ADGUkTkJ4GU.mp4 Normal -1 -1
+AGkNLhAH-x8.mp4 Normal -1 -1
+AMde_a0Xugk.mp4 Anomaly 0 300
+AV4BsRvqo2o.mp4 Anomaly 270 420
+AXamXWHsZVU.mp4 Anomaly 0 1800
+B16PrFTItEU.mp4 Anomaly 60 330
+B2izTHUNxUU.mp4 Anomaly 0 300 6270 7470
+BBUs9EUvQfw.mp4 Anomaly 0 690
+BP2tuzM8Mvo.mp4 Anomaly 0 1620
+BSwYZJurlpE.mp4 Anomaly 660 810
+BajFJfACYj0.mp4 Anomaly 0 570
+BbYWfqxKyNQ.mp4 Anomaly 0 120
+BmhU5Bh1OkY.mp4 Normal -1 -1
+C4rjJD3-BjU.mp4 Anomaly 0 1620
+C6zv2osKg2Y.mp4 Anomaly 0 420
+C8Dm3dBWq0g.mp4 Anomaly 60 150 90 150
+CNs_BrzO7ZM.mp4 Anomaly 90 870
+CQ4n7DnBK3I.mp4 Normal -1 -1
+CTArPaBHq6s.mp4 Anomaly 0 780
+CgEeiZL3cU4.mp4 Anomaly 120 960 1110 1590 120 960 1110 1590
+CsyugMOkfC8.mp4 Anomaly 240 330 390 510 570 750
+Cw4tllmq7Kg.mp4 Anomaly 0 1740
+DN7Rgw5gN3c.mp4 Anomaly 0 60 120 570 630 870
+DbKt6eA05_Q.mp4 Anomaly 0 840
+Dh1c2zE_NEk.mp4 Anomaly 0 480
+DjiSwT8ayxI.mp4 Anomaly 0 1170
+DrSS0ISe4mQ.mp4 Normal -1 -1
+Dz-pwf3wuEA.mp4 Normal -1 -1
+DzFx7xHOaMY.mp4 Anomaly 0 150 150 240
+E3KJ3HIuCac.mp4 Anomaly 60 240 840 900
+ERo6dzopoNQ.mp4 Anomaly 420 2010
+EWKNd25Wm0Q.mp4 Anomaly 930 990
+EZdFhlzPh1M.mp4 Anomaly 0 5400
+Ed44skIcHv4.mp4 Anomaly 120 150 120 150
+EfLtAQalM0g.mp4 Anomaly 0 2700
+Ei6U9XnED90.mp4 Anomaly 450 1200
+EmRUMPcZ00g.mp4 Normal -1 -1
+Es8omarcwDE.mp4 Anomaly 0 510 2580 3630 4950 5190 8370 8850
+EuWizKUIHi8.mp4 Anomaly 0 300
+FEY-w3HiKHo.mp4 Normal -1 -1
+FQ5GOKRRnV0.mp4 Normal -1 -1
+FSf_oVzct14.mp4 Anomaly 0 30
+FUMT1K56d-E.mp4 Anomaly 0 300
+FXa4OT8phXo.mp4 Anomaly 0 330
+FadGXllVwnM.mp4 Anomaly 0 630 660 1170
+FazH3euG2JM.mp4 Normal -1 -1
+FkTjxlYvLCI.mp4 Anomaly 0 720
+FmGDWjPHk6o.mp4 Normal -1 -1
+Fytp3kt25xc.mp4 Anomaly 0 840
+G0XyrIarLyA.mp4 Anomaly 0 330
+G4K8AjNIVPA.mp4 Anomaly 0 60 180 210
+G67yp_KTvqE.mp4 Anomaly 60 840
+GMq2RdKw1qw.mp4 Normal -1 -1
+GWRki28Uv08.mp4 Anomaly 0 90
+GZdCr3yl1gg.mp4 Anomaly 0 210
+GdNRX8Lu43Y.mp4 Anomaly 690 990
+GmleTIyfHoo.mp4 Anomaly 270 540
+GsrAvmomdUM.mp4 Anomaly 420 450
+GzaebgiN_YM.mp4 Anomaly 1050 1200 1380 1500 1710 1800
+HFdLxWz1F40.mp4 Anomaly 0 540
+HIXhNGuCONs.mp4 Anomaly 0 600
+HMth1sepu9k.mp4 Anomaly 0 240
+HTu7Tq1VNBk.mp4 Anomaly 330 1440
+HUTUNq9TOKY.mp4 Normal -1 -1
+HdnHJF4RsF4.mp4 Anomaly 0 1230
+HiBJuKBPmkA.mp4 Anomaly 0 1560
+HnYuPOb6HnE.mp4 Anomaly 0 480
+Htu-56Wo6KI.mp4 Anomaly 0 1740
+I2mDNv4oFEE.mp4 Anomaly 90 360
+IdtF3YNJHzc.mp4 Anomaly 0 150 840 1050
+Ip5nvOt2NKM.mp4 Normal -1 -1
+IyelFoJ9BAo.mp4 Anomaly 930 3780
+J6J4DHignpk.mp4 Anomaly 0 1380 1920 1980
+JJOtrvHb194.mp4 Normal -1 -1
+JRa-OgFTfTw.mp4 Anomaly 150 270
+JVwLv_r5dI0.mp4 Normal -1 -1
+JcB05Pi2pqw.mp4 Normal -1 -1
+K5URol8upHw.mp4 Anomaly 150 1680
+KCUrQZ19usk.mp4 Normal -1 -1
+KjOK-XOJzlI.mp4 Anomaly 0 3600
+L1-zJIWD-jA.mp4 Normal -1 -1
+L7q5_rhBKkU.mp4 Anomaly 30 120
+LVHfbIOr36E.mp4 Normal -1 -1
+LbIMTLqB_eY.mp4 Anomaly 270 390 480 570 690 810 930 990 1140 1260
+LbuXaS3bAVY.mp4 Normal -1 -1
+LdzOVYz2QI4.mp4 Normal -1 -1
+LsW__xXLdFo.mp4 Normal -1 -1
+LzTDwq2R_u4.mp4 Anomaly 0 180
+MBRyGBhWQjI.mp4 Anomaly 180 360 600 930 1110 2130
+MU8jOMxQ8_8.mp4 Anomaly 180 300 630 750
+Mvd4lC_VpLc.mp4 Normal -1 -1
+NC8BhrVJxGE.mp4 Anomaly 150 300
+Ntl1_qxVRAs.mp4 Anomaly 0 210 630 870
+O7NYx1dkzwY.mp4 Anomaly 210 420 1110 1200
+OY6t3YCvpMk.mp4 Normal -1 -1
+Octf2PTwhos.mp4 Normal -1 -1
+OxzE4_EhA5g.mp4 Anomaly 870 900
+PL057SXr5g8.mp4 Anomaly 0 930
+Po7mKN5Xbjg.mp4 Anomaly 120 630
+PsmBu5QTcBw.mp4 Anomaly 0 840
+Q4BDXEa4jws.mp4 Anomaly 420 540 540 1650
+Q7nqeXosiq8.mp4 Anomaly 0 150 270 390
+Qm6maKCtNPA.mp4 Anomaly 0 150 150 480
+R3AiPN0LBcY.mp4 Anomaly 780 990
+REY9LcAjaDs.mp4 Normal -1 -1
+Ryxlv_Uc8jU.mp4 Normal -1 -1
+SZn9MR1e3gQ.mp4 Anomaly 270 330 930 990 1320 1350
+SsDhTe9mEbI.mp4 Anomaly 90 270
+TL4TC7XOwjw.mp4 Anomaly 3480 5190
+T_2kpLr8Olg.mp4 Anomaly 240 390 510 780 1050 1170
+U-y3yaJsajU.mp4 Normal -1 -1
+UD9tnf28ML8.mp4 Normal -1 -1
+USgWGgYPx_s.mp4 Anomaly 60 150
+W274l2WOcsE.mp4 Anomaly 0 1200 210 480
+_07UByOkHuw.mp4 Normal -1 -1
+_D6xV8A063c.mp4 Normal -1 -1
+_Eg-nfZG_f0.mp4 Anomaly 0 150 180 300
+_MHeszQD0rA.mp4 Normal -1 -1
+_Nae0ORSPqI.mp4 Normal -1 -1
+_NahUTkvZY0.mp4 Normal -1 -1
+_PyhBYGsplE.mp4 Anomaly 240 480
+_SDP6HBJLqk.mp4 Normal -1 -1
+_T_vjr_d0OE.mp4 Normal -1 -1
+_UbBCMXMORE.mp4 Normal -1 -1
+_Uf7XgPCmj0.mp4 Anomaly 270 840 900 1020 1080 1440 1500 1560 1590 1680 1710 1740 1800 1920 1950 1980 2010 2100 2190 2220 2310 2430
+_Z1Z92Mx67g.mp4 Normal -1 -1
+_Zf4ebfqO3I.mp4 Normal -1 -1
+_ZrGfJJuHw4.mp4 Anomaly 0 270
+_aofdWAiM2I.mp4 Anomaly 0 120 210 210
+_borc9k3ApI.mp4 Anomaly 0 0 60 180 270 330
+_eu_K0r29R8.mp4 Anomaly 0 690
+_hR2hZZmPxQ.mp4 Anomaly 270 360
+_hSVCagIGHU.mp4 Anomaly 0 210 690 750
+_hjbKyRfubg.mp4 Normal -1 -1
+_iAEfEtLB1U.mp4 Normal -1 -1
+_nUbFIzUm5I.mp4 Anomaly 540 630
+_qqXaq7ApL8.mp4 Anomaly 0 1200
+_rA60cbH70c.mp4 Anomaly 360 8940
+_u9u6k0V4rM.mp4 Normal -1 -1
+_zKqFLIqYts.mp4 Normal -1 -1
+_zdRAUav0ZA.mp4 Anomaly 1110 1290 1710 1800 2610 2700
+a7Kt6YUafuU.mp4 Normal -1 -1
+a8EF-B6-ETg.mp4 Anomaly 0 30 90 90 330 420
+a8VGa57Rr4w.mp4 Normal -1 -1
+aJbQ6-r7CQs.mp4 Anomaly 0 3390
+aNc42SiiFrs.mp4 Anomaly 270 360
+aQKGbGEv_rg.mp4 Normal -1 -1
+aQnmJGcjGaA.mp4 Anomaly 210 300
+aRecc7Rm564.mp4 Anomaly 0 420
+aVf0wtB8kSI.mp4 Anomaly 240 360 450 540 960 1080 1200 1290 1380 1470
+acc72JibHnc.mp4 Normal -1 -1
+aduA4dL5BMQ.mp4 Normal -1 -1
+awvpqKnBaC0.mp4 Anomaly 150 180
+b0dDwVNVzmU.mp4 Normal -1 -1
+b1CRhlHnzmM.mp4 Normal -1 -1
+b5eLaX79_M8.mp4 Anomaly 0 120 270 450
+b9bS5FRgDtg.mp4 Anomaly 0 1470
+bSUvXq-Y--o.mp4 Anomaly 0 240
+bUmrsBlC7LQ.mp4 Anomaly 0 2220
+bY6dGzFDsxE.mp4 Anomaly 0 2580
+bf2mp6pSOqk.mp4 Normal -1 -1
+bgiqBNsQBZ8.mp4 Anomaly 420 900
+bpEt4lICtTs.mp4 Normal -1 -1
+bwdQ0xwwKmI.mp4 Anomaly 90 150
+c7fzhI4OCNs.mp4 Normal -1 -1
+cBaHmuR7Mj4.mp4 Anomaly 0 420
+cM2YnOVRndU.mp4 Anomaly 30 150
+cT4ejbNb6WE.mp4 Anomaly 660 3480 3750 5070 5790 6060
+cYi_sFp9riY.mp4 Anomaly 0 360
+cjAne860py0.mp4 Anomaly 0 420
+cnu2Blwkq_w.mp4 Normal -1 -1
+coUE_HUoLxY.mp4 Anomaly 0 2040 4980 7620
+csUjfyDFpOE.mp4 Anomaly 120 150
+cyCzJEF1foY.mp4 Anomaly 150 4170
+dKQIwbodZxM.mp4 Normal -1 -1
+dZLtHii39Gg.mp4 Anomaly 210 660
+dmehjq6sF9M.mp4 Normal -1 -1
+drqdVBdi2fk.mp4 Anomaly 0 1440
+dvA9RBNCWR8.mp4 Normal -1 -1
+dzL0fPd6dRU.mp4 Anomaly 0 1140
+e5tbMMQYdTs.mp4 Anomaly 0 600
+eEnBAw_In-c.mp4 Anomaly 120 150
+eTKYIlTR7Ss.mp4 Anomaly 150 210 810 840
+eXBNsrinGHY.mp4 Anomaly 90 780 2160 2910 3450 4470 5310 5850 6300 6750
+eb-OxQ0xT0Y.mp4 Normal -1 -1
+eoIqjUE7S_o.mp4 Normal -1 -1
+ezWqFe0Lf64.mp4 Normal -1 -1
+fFFoc_J6C7I.mp4 Anomaly 0 240
+fGErb5QKdRg.mp4 Anomaly 570 600
+fI5EHE5PXTQ.mp4 Anomaly 1320 1530 1740 1770 5220 5880 6090 7440
+fJCNdB2JKiI.mp4 Normal -1 -1
+fQM7wjJLpFc.mp4 Anomaly 90 330
+fSodTCYNF6w.mp4 Anomaly 0 270
+fVWDxSjLjYg.mp4 Normal -1 -1
+fZZ9PDQnGhY.mp4 Normal -1 -1
+f_Auh61aN9Y.mp4 Anomaly 240 750
+feA2Rhw5G1E.mp4 Anomaly 0 450
+foGmV0UsKEg.mp4 Anomaly 30 210
+foiR2izLYME.mp4 Anomaly 600 2340
+fpcq6lwK92w.mp4 Normal -1 -1
+fxFWAXD4rPs.mp4 Normal -1 -1
+gAT5zyoYt9U.mp4 Anomaly 0 1500
+gCqBu8d6HKE.mp4 Anomaly 30 210
+gH2JzZ9XF30.mp4 Anomaly 270 780
+gLWUppSJ3Bs.mp4 Anomaly 0 2730
+gSu9-lEvqz0.mp4 Normal -1 -1
+gXfUy3Od6uY.mp4 Normal -1 -1
+gjD2ve-rhjU.mp4 Anomaly 150 570
+gjcQmLSPeJw.mp4 Normal -1 -1
+gv14LZrHrSE.mp4 Anomaly 0 90
+gvBsoESIbZM.mp4 Normal -1 -1
+hVKUfFFjVXY.mp4 Anomaly 0 1860
+hg4zNfzfRnY.mp4 Anomaly 0 210 330 600 720 960 1170 1470 1620 1800
+hkms-F7gTXk.mp4 Anomaly 510 3150
+hlqHBYDcWe4.mp4 Anomaly 0 1590
+hpdQRdN2y-w.mp4 Normal -1 -1
+humHKQTcs_4.mp4 Normal -1 -1
+i91XJkpMGc4.mp4 Normal -1 -1
+iDYfVGijy_M.mp4 Normal -1 -1
+iDifKv2z2d0.mp4 Normal -1 -1
+iEYMFw2mMog.mp4 Normal -1 -1
+iEx17dwOv8U.mp4 Normal -1 -1
+iQW-BE8abZs.mp4 Anomaly 1050 1140 1410 1830 2340 2970
+icAHLYXebfg.mp4 Anomaly 0 630 1140 1860
+iiFeqi--C7I.mp4 Anomaly 0 240 300 390
+iksdFRxTQlI.mp4 Normal -1 -1
+iz7EYoBi16U.mp4 Anomaly 0 330
+j-1TBCJZgUE.mp4 Anomaly 30 240 30 240
+jCUY-kaO7lQ.mp4 Normal -1 -1
+jVrlZTQliSY.mp4 Anomaly 930 1650 1800 2070 3270 3570 6180 6750
+jk9n1BCEnVI.mp4 Anomaly 240 450
+kCNNifJ9YtE.mp4 Anomaly 0 210 210 450 480 720 780 960 1020 1170
+kNL5YxxQvxI.mp4 Anomaly 210 210 720 750
+kQUw_2-irGw.mp4 Anomaly 0 30 420 510
+kZNjbWy6c7c.mp4 Anomaly 1470 1950
+k_uZibWbItE.mp4 Normal -1 -1
+kfSh9YRuin4.mp4 Anomaly 60 150 240 360
+kokpHTHvaXA.mp4 Anomaly 0 120 660 960
+kx4fR5FyK7k.mp4 Normal -1 -1
+l2kRXHAmns4.mp4 Anomaly 0 180
+lT0iwUQCaYk.mp4 Anomaly 240 300 300 480
+m9GvlScFSVE.mp4 Anomaly 420 480 480 1020
+mGl1-wjX3zI.mp4 Anomaly 150 480
+mmergG4syvk.mp4 Anomaly 120 330 1020 1290 1890 2100
+mntCjeEWnjs.mp4 Anomaly 60 1860
+myKU_2o6cL8.mp4 Normal -1 -1
+nCikkiEwqCU.mp4 Normal -1 -1
+nVBcJdQB0K4.mp4 Anomaly 540 690 780 840 930 1350 1890 2190 2250 2430
+nnYy_x0WC5Y.mp4 Anomaly 90 540
+nsKuVfDpmfs.mp4 Anomaly 510 570
+nxmd0Mei608.mp4 Anomaly 30 150
+oJHdMcajxZM.mp4 Anomaly 330 510
+o_JgFtfxZ9I.mp4 Normal -1 -1
+p2nJs-Vjk1w.mp4 Anomaly 270 690
+p7gFetnQtls.mp4 Normal -1 -1
+pU8Cw1Md1Pg.mp4 Anomaly 330 450
+pZ9bn8Npquw.mp4 Normal -1 -1
+ptQpo_nMmZI.mp4 Anomaly 0 90 1020 1080
+q1FXM0zQLEY.mp4 Normal -1 -1
+q1Ug0i9XC1U.mp4 Anomaly 30 390
+qAJQpyXqTy8.mp4 Anomaly 60 120 390 1140
+qIPS0UXaoTo.mp4 Anomaly 0 360 360 480
+qZ8D6keEY4A.mp4 Anomaly 60 150
+sQEN9q8cbhM.mp4 Normal -1 -1
+t-Q5GvzzZNU.mp4 Anomaly 240 330
+t3_Ovo1h4h4.mp4 Normal -1 -1
+tm3vNKw_Ius.mp4 Anomaly 0 60
+vMWq3HJQqnQ.mp4 Anomaly 0 270
+vVFfWrUBqgE.mp4 Anomaly 4080 4590 5550 6960
+vVoxvaO9hTY.mp4 Normal -1 -1
+wcKniGaSEx0.mp4 Normal -1 -1
