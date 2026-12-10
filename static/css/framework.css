@@ -1,0 +1,409 @@
+/* Same original image twice: blurred base + clipped sharp copies. */
+.framework-frame {
+    position:relative;
+    overflow:hidden;
+    background:white;
+    border:1px solid var(--line);
+    border-radius:12px;
+    isolation:isolate;
+}
+
+.framework-frame .base {
+    width:100%;
+    transition:filter .3s,opacity .3s;
+}
+
+.framework-frame.is-focused .base {
+    filter:blur(3px);
+    opacity:.27;
+}
+
+.focus-layer {
+    position:absolute;
+    inset:0;
+    width:100%;
+    height:100%;
+    pointer-events:none;
+}
+
+.focus-layer img {
+    width:100%;
+    height:100%;
+    object-fit:fill;
+}
+
+.focus-outline {
+    display: none;
+}
+
+@media (max-width: 700px) {
+    .framework-detail {
+        padding: 14px;
+    }
+
+    .framework-detail img {
+        width: 100%;
+    }
+}
+
+.step {
+    font-size:.9rem;
+    padding:8px 14px;
+}
+
+.step-panel {
+    margin-top:16px;
+    min-height:120px;
+    background:var(--blue-50);
+    border:1px solid var(--line);
+    border-radius:14px;
+    padding:20px;
+}
+
+.step-panel h3 {
+    margin:0 0 8px;
+    color:var(--blue-700);
+}
+
+.step-panel p {
+    margin:0;
+}
+
+.step-panel figure {
+    margin-top:18px;
+}
+
+.step-panel figure img {
+    max-width:min(100%,560px);
+    margin:auto;
+}
+
+.nav-actions {
+    align-items:center;
+    justify-content:space-between;
+}
+
+.nav-actions span {
+    font-size:.9rem;
+    color:var(--ink-soft);
+}
+
+/* =========================================
+   Framework Overview
+   ========================================= */
+
+.framework-lead {
+    font-size: 1.05rem;
+    line-height: 1.8;
+    text-align: left;
+    margin: 0 0 24px;
+}
+
+#framework .step-panel {
+    background: var(--blue-50);
+    border: 1.5px solid var(--blue-300);
+    border-radius: var(--radius);
+
+    padding: 24px;
+    margin: 24px 0 0;
+    min-height: 0;
+}
+
+#framework .step-panel h3 {
+    font-size: 1.4rem;
+    font-weight: 800;
+    color: var(--blue-700);
+    margin: 0 0 12px;
+}
+
+#framework .step-panel p {
+    font-size: 1.05rem;
+    line-height: 1.8;
+    margin: 0;
+}
+
+.framework-figure {
+    border: 1.5px solid var(--blue-300);
+    background: #ffffff;
+    border-radius: var(--radius);
+    padding: 20px;
+    margin: 0;
+}
+#framework .framework-frame {
+    border: none;
+    border-radius: 0;
+    background: #ffffff;
+}
+
+.framework-frame .base {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.framework-detail {
+    background: #ffffff;
+    border: 1.5px solid var(--blue-300);
+    border-radius: 14px;
+
+    padding: 24px;
+    margin: 24px 0 0;
+}
+
+.framework-detail img {
+    display: block;
+    width: 85%;
+    max-width: 850px;
+    height: auto;
+    margin: 0 auto;
+}
+
+#framework .step {
+    font-size: 0.95rem;
+    border: 1.5px solid var(--blue-300);
+}
+
+#framework .step[aria-pressed="true"] {
+    background: var(--blue-100);
+    border-color: var(--blue-500);
+    color: var(--blue-700);
+}
+
+/* =========================================
+   Framework Figure
+   ========================================= */
+
+#framework .framework-figure {
+    border: 1.5px solid var(--blue-300);
+    background: #ffffff;
+    border-radius: var(--radius);
+    padding: 20px;
+    margin: 0;
+}
+
+#framework .framework-frame {
+    position: relative;
+    overflow: hidden;
+    border: none;
+    border-radius: 0;
+    background: #ffffff;
+}
+
+#framework .framework-frame .base {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+
+/* =========================================
+   Blur and Focus
+   ========================================= */
+
+#framework .framework-frame.is-focused .base {
+    filter: blur(3px);
+    opacity: 0.27;
+}
+
+#framework .focus-layer {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+}
+
+#framework .focus-layer img {
+    width: 100%;
+    height: 100%;
+    object-fit: fill;
+    background: #ffffff;
+}
+
+#framework .focus-outline {
+    display: none;
+}
+
+
+/* =========================================
+   Step Buttons
+   ========================================= */
+
+#framework .steps {
+    gap: 8px;
+}
+
+#framework .step {
+    font-size: 0.95rem;
+    font-weight: 700;
+    border: 1.5px solid var(--blue-300);
+}
+
+#framework .step[aria-pressed="true"] {
+    background: var(--blue-100);
+    border-color: var(--blue-500);
+    color: var(--blue-700);
+}
+
+
+/* =========================================
+   Navigation
+   ========================================= */
+
+#framework .nav-actions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    margin: 18px 0 24px;
+}
+
+#framework #step-count {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--blue-700);
+}
+
+
+/* =========================================
+   Step Description
+   ========================================= */
+
+#framework .step-panel {
+    background: var(--blue-50);
+    border: 1.5px solid var(--blue-300);
+    border-radius: var(--radius);
+
+    padding: 24px;
+    margin: 0;
+    min-height: 0;
+}
+
+#framework .step-panel h3 {
+    font-size: 1.4rem;
+    font-weight: 800;
+    color: var(--blue-700);
+
+    margin: 0 0 14px;
+}
+
+#framework #step-text p {
+    font-size: 1.05rem;
+    line-height: 1.8;
+
+    margin: 0 0 12px;
+}
+
+#framework #step-text p:last-child {
+    margin-bottom: 0;
+}
+
+
+/* =========================================
+   LaTeX Equation
+   ========================================= */
+
+#framework .framework-equation {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 38px;
+    gap: 8px;
+    align-items: center;
+
+    background: transparent;
+    border: none;
+    border-radius: 0;
+
+    padding: 8px 0;
+    margin: 14px 0;
+}
+
+#framework .framework-equation-math {
+    min-width: 0;
+    overflow-x: auto;
+    overflow-y: hidden;
+
+    text-align: center;
+    font-size: 1.2rem;
+
+    padding: 4px 0;
+}
+
+#framework .framework-equation-math mjx-container {
+    margin: 0.4em 0 !important;
+}
+
+#framework .framework-equation-number {
+    font-size: 1rem;
+    color: var(--ink-soft);
+    text-align: right;
+}
+
+/* Prevent duplicated MathJax equations */
+
+#framework mjx-assistive-mml {
+    position: absolute !important;
+    width: 1px !important;
+    height: 1px !important;
+    padding: 0 !important;
+    margin: -1px !important;
+    overflow: hidden !important;
+    clip-path: inset(50%) !important;
+    white-space: nowrap !important;
+    border: 0 !important;
+}
+
+
+/* =========================================
+   Mobile Responsive
+   ========================================= */
+
+@media (max-width: 700px) {
+
+    #framework .framework-figure,
+    #framework .step-panel,
+    #framework .framework-detail {
+        padding: 14px;
+    }
+
+    #framework .framework-detail img {
+        width: 100%;
+    }
+
+    #framework .framework-equation {
+        padding: 6px 0;
+        margin: 10px 0;
+        grid-template-columns: minmax(0, 1fr) 28px;
+        gap: 4px;
+    }
+
+    #framework .framework-equation-math {
+        font-size: 0.95rem;
+        padding: 2px 0;
+    }
+
+    #framework .framework-equation-number {
+        font-size: 0.85rem;
+    }
+
+}
+
+/* =========================================
+   Token Pruning Detail Figure
+   ========================================= */
+
+#framework .framework-detail {
+    background: #ffffff;
+    border: 1.5px solid var(--blue-300);
+    border-radius: 14px;
+
+    padding: 24px;
+    margin: 24px 0 0;
+}
+
+#framework .framework-detail img {
+    display: block;
+    width: 85%;
+    max-width: 850px;
+    height: auto;
+    margin: 0 auto;
+}
