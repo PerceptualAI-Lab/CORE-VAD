@@ -815,3 +815,18 @@ footer {
     text-align: center;
     margin: 0 0 24px;
 }
+
+/* =========================================
+   Citation
+   ========================================= */
+
+.citation-placeholder {
+    background: var(--blue-50);
+    border: 1.5px solid var(--blue-300);
+    border-radius: var(--radius);
+    padding: 24px;
+    font-size: 1.05rem;
+    line-height: 1.8;
+    color: var(--ink-soft);
+    text-align: center;
+}
