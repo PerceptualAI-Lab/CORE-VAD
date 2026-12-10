@@ -712,7 +712,7 @@ footer {
     font-weight: 800;
     color: var(--blue-700);
     text-align: left;
-    margin: 36px 0 14px;
+    margin: 56px 0 14px;
 }
 
 #ablation .ablation-subtitle:first-of-type {
@@ -796,4 +796,22 @@ footer {
     color: var(--blue-700);
     font-size: 1.25em;
     font-weight: 600;
+}
+
+/* =========================================
+   Quantitative & Ablation Table Layout
+   ========================================= */
+
+#quantitative .table-wrap,
+#ablation .table-wrap {
+    margin: 16px 0 10px;
+}
+
+#quantitative .caption,
+#ablation .caption {
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: var(--ink-soft);
+    text-align: center;
+    margin: 0 0 24px;
 }
