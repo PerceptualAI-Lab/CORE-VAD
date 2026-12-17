@@ -22,7 +22,7 @@
 <p align="center">
   <a href="https://perceptualai-lab.github.io/CORE-VAD/"><img src="https://img.shields.io/badge/Project-Page-0284C7?style=flat-square" alt="Project Page"></a>
   <img src="https://img.shields.io/badge/AAAI-2027-003366?style=flat-square" alt="AAAI 2027">
-  <a href="https://arxiv.org/pdf/2612.26062"><img src="https://img.shields.io/badge/arXiv-Coming%20Soon-b31b1b?style=flat-square" alt="arXiv">
+  <a href="https://arxiv.org/abs/2612.26062"><img src="https://img.shields.io/badge/arXiv-2612.26062-b31b1b?style=flat-square&logo=arxiv&logoColor=white" alt="arXiv"></a>
 </p>
 
 <!-- <hr> -->
