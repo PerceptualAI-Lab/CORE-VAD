@@ -63,6 +63,15 @@
 ];
 
     const video = demo.querySelector("#qual-video");
+    video.muted = true;
+    video.defaultMuted = true;
+    
+    // 음소거 해제 방지
+    video.addEventListener("volumechange", () => {
+        if (!video.muted) {
+            video.muted = true;
+        }
+    });
     const shiftTitle = demo.querySelector("#qual-shift-title");
     const shiftDescription = demo.querySelector("#qual-shift-description");
     const eventText = demo.querySelector("#qual-event");
