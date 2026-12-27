@@ -68,7 +68,7 @@
 }
 
 #qualitative .qual-shift-info h4 {
-    margin: 0 0 10px;
+    margin: 0;
     font-size: 1.08rem;
     font-weight: 800;
     color: var(--blue-700, #245c90);
@@ -76,12 +76,6 @@
     line-height: 1.6;
 }
 
-#qualitative .qual-shift-description {
-    color: var(--ink-soft, #52647a);
-    font-size: .92rem;
-    margin: 0;
-    line-height: 1.5;
-}
 
 
 /* Event + Context → Label, in one horizontal row */
