@@ -1,0 +1,265 @@
+/* =========================================
+   Interactive Qualitative Results
+   All styles are scoped to #qualitative.
+   ========================================= */
+
+#qualitative .qualitative-subtitle {
+    text-align: center;
+    margin: 6px 0 10px;
+    font-size: 1.24rem;
+}
+
+#qualitative .qualitative-lead {
+    max-width: 880px;
+    text-align: center;
+    color: var(--ink-soft, #52647a);
+    margin: 0 auto 24px;
+    line-height: 1.7;
+}
+
+#qualitative .qual-demo {
+    border: 1px solid var(--blue-300, #b5d4ef);
+    border-radius: var(--radius, 20px);
+    background: var(--blue-50, #f4f9ff);
+    padding: clamp(16px, 2.6vw, 28px);
+}
+
+/* Keep all six examples visible at the top. */
+#qualitative .qual-case-selector {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 9px;
+    max-width: 850px;
+    margin: 0 auto 18px;
+}
+
+#qualitative .qual-case-btn {
+    min-width: 0;
+    cursor: pointer;
+    border: 1px solid var(--blue-300, #b5d4ef);
+    border-radius: 999px;
+    padding: 10px 8px;
+    color: var(--blue-700, #245c90);
+    background: #ffffff;
+    font: inherit;
+    font-size: .96rem;
+    font-weight: 700;
+    line-height: 1.5;
+    white-space: nowrap;
+    transition: background-color .15s, color .15s, border-color .15s;
+}
+
+#qualitative .qual-case-btn[aria-pressed="true"] {
+    color: #ffffff;
+    background: var(--blue-700, #245c90);
+    border-color: var(--blue-700, #245c90);
+}
+
+#qualitative .qual-case-btn[aria-pressed="false"]:hover {
+    background: var(--blue-100, #eaf3fc);
+    border-color: var(--blue-500, #659ac9);
+}
+
+#qualitative .qual-shift-info {
+    text-align: center;
+    padding: 0 0 18px;
+    margin-bottom: 22px;
+    border-bottom: 1px solid var(--blue-200, #d4e6f7);
+}
+
+#qualitative .qual-shift-info h4 {
+    margin: 0 0 10px;
+    font-size: 1.08rem;
+    font-weight: 800;
+    color: var(--blue-700, #245c90);
+    white-space: pre-line;
+    line-height: 1.6;
+}
+
+#qualitative .qual-shift-description {
+    color: var(--ink-soft, #52647a);
+    font-size: .92rem;
+    margin: 0;
+    line-height: 1.5;
+}
+
+
+/* Event + Context → Label, in one horizontal row */
+#qualitative .qual-context-summary {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 24px minmax(0, 1.9fr) 24px minmax(0, 1fr);
+    align-items: stretch;
+    gap: 9px;
+    margin: 0 auto 21px;
+}
+
+#qualitative .qual-context-block,
+#qualitative .qual-label-block {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    min-width: 0;
+    min-height: 86px;
+    padding: 13px 12px;
+    text-align: center;
+    border: 1px solid var(--blue-300, #b5d4ef);
+    border-radius: 12px;
+    background: #ffffff;
+}
+
+#qualitative .qual-field-name {
+    color: var(--ink-soft, #52647a);
+    font-size: .75rem;
+    font-weight: 700;
+    letter-spacing: .03em;
+    text-transform: uppercase;
+    line-height: 1.4;
+}
+
+#qualitative .qual-context-block strong,
+#qualitative .qual-label-block strong {
+    color: var(--ink, #23354a);
+    font-size: clamp(.95rem, 1.55vw, 1.1rem);
+    line-height: 1.45;
+    overflow-wrap: anywhere;
+}
+
+#qualitative .qual-operator {
+    align-self: center;
+    color: var(--blue-700, #245c90);
+    font-size: 1.35rem;
+    font-weight: 700;
+    text-align: center;
+    line-height: 1;
+}
+
+#qualitative .qual-label-block[data-label="normal"] {
+    background: #edf8f2;
+    border-color: #a6d4b9;
+}
+
+#qualitative .qual-label-block[data-label="normal"] strong {
+    color: #23734d;
+}
+
+#qualitative .qual-label-block[data-label="abnormal"] {
+    background: #fff2f2;
+    border-color: #e3b4b4;
+}
+
+#qualitative .qual-label-block[data-label="abnormal"] strong {
+    color: #aa3d3d;
+}
+
+/* Only the combined video and anomaly-score plot below the summary. */
+#qualitative .qual-media {
+    min-width: 0;
+    width: 100%;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 8px;
+    background: #ffffff;
+    border: 1px solid var(--blue-200, #d4e6f7);
+    border-radius: 13px;
+}
+
+#qualitative #qual-video {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1080 / 1120;
+    object-fit: contain;
+    border-radius: 7px;
+    background: #ffffff;
+}
+
+#qualitative .qual-media-error {
+    color: #aa3d3d;
+    font-size: .86rem;
+    margin: 8px 4px 2px;
+    text-align: center;
+}
+
+#qualitative [hidden] {
+    display: none !important;
+}
+
+#qualitative button:focus-visible {
+    outline: 3px solid var(--blue-500, #659ac9);
+    outline-offset: 3px;
+}
+
+@media (max-width: 760px) {
+    #qualitative .qual-case-selector {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 8px;
+        margin-bottom: 15px;
+    }
+
+    #qualitative .qual-shift-info {
+        padding-bottom: 15px;
+        margin-bottom: 16px;
+    }
+
+    #qualitative .qual-context-summary {
+        grid-template-columns: minmax(0, 1fr) 16px minmax(0, 1.65fr) 16px minmax(0, 1fr);
+        gap: 5px;
+    }
+
+    #qualitative .qual-context-block,
+    #qualitative .qual-label-block {
+        min-height: 90px;
+        padding: 10px 6px;
+    }
+
+    #qualitative .qual-field-name {
+        font-size: .63rem;
+    }
+
+    #qualitative .qual-context-block strong,
+    #qualitative .qual-label-block strong {
+        font-size: .82rem;
+    }
+}
+
+/* Avoid an unreadably narrow context cell on phones. */
+@media (max-width: 520px) {
+    #qualitative .qual-context-summary {
+        grid-template-columns: minmax(0, 1fr) 18px minmax(0, 1.5fr);
+        gap: 7px;
+    }
+
+    #qualitative .qual-context-block,
+    #qualitative .qual-label-block {
+        min-height: 0;
+        padding: 10px;
+    }
+
+    #qualitative .qual-context-block strong,
+    #qualitative .qual-label-block strong {
+        font-size: .92rem;
+    }
+
+    #qualitative .qual-operator-arrow {
+        display: none;
+    }
+
+    #qualitative .qual-label-block {
+        grid-column: 1 / -1;
+    }
+}
+
+@media (max-width: 380px) {
+    #qualitative .qual-case-btn {
+        font-size: .88rem;
+        padding: 8px 5px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #qualitative .qual-case-btn {
+        transition: none;
+    }
+}
