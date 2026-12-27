@@ -17,6 +17,7 @@
     <!-- CORE-VAD Styles -->
     <link href="static/css/theme.css" rel="stylesheet"/>
     <link href="static/css/framework.css" rel="stylesheet"/>
+    <link href="static/css/qualitative.css" rel="stylesheet"/>
 
     <!-- MathJax -->
 <script>
@@ -34,6 +35,7 @@
   </script>
   <script defer="" src="static/js/media.js">
   </script>
+  <script defer src="static/js/qualitative.js"></script>
  </head>
  <body>
   <!-- 01 TITLE -->
@@ -853,51 +855,81 @@
 <section class="section" id="qualitative">
     <h2 class="section-title">Qualitative Results</h2>
 
-    <h3 class="qualitative-subtitle">
-        VAD Results under Label Shift
-    </h3>
-
+    <h3 class="qualitative-subtitle">VAD Results under Label Shift</h3>
     <p class="qualitative-lead">
-        Under both test-time and train-time label shifts,
-        VadCLIP assigns low anomaly scores to abnormal intervals,
-        whereas CORE-VAD produces high anomaly scores
-        aligned with the ground truth.
+        The same event can be normal or abnormal depending on its context.
+        Select a video to compare the context-aware predictions of CORE-VAD
+        with VadCLIP.
     </p>
 
-    <div class="grid2">
+    <div class="qual-demo">
+        <div class="qual-case-selector" id="qual-case-selector"
+             role="group" aria-label="Select one of six qualitative videos">
+            <button type="button" class="qual-case-btn"
+                    data-case="crossing" aria-pressed="true">
+                Video 1
+            </button>
+            <button type="button" class="qual-case-btn"
+                    data-case="climbing" aria-pressed="false">
+                Video 2
+            </button>
+            <button type="button" class="qual-case-btn"
+                    data-case="throwing" aria-pressed="false">
+                Video 3
+            </button>
+            <button type="button" class="qual-case-btn"
+                    data-case="shooting-normal" aria-pressed="false">
+                Video 4
+            </button>
+            <button type="button" class="qual-case-btn"
+                    data-case="dropping" aria-pressed="false">
+                Video 5
+            </button>
+            <button type="button" class="qual-case-btn"
+                    data-case="shooting-abnormal" aria-pressed="false">
+                Video 6
+            </button>
+        </div>
 
-        <!-- Test-time Label Shift -->
-        <article class="card-soft qualitative-card">
+        <div class="qual-shift-info" aria-live="polite">
+            <h4 id="qual-shift-title">Test-time Label Shift
+(Train-time only Normal &rarr; Test-time Abnormal)</h4>
+            <p class="qual-shift-description" id="qual-shift-description">
+                Trained only on normal road-crossing examples, the model must
+                detect pedestrians crossing in active traffic as abnormal at test time.
+            </p>
+        </div>
 
-            <h3>Test-time Label Shift (N → A)</h3>
+        <!-- Event + Context → Label, above the selected video -->
+        <div class="qual-context-summary" aria-live="polite" aria-label="Event, context, and ground-truth label">
+            <div class="qual-context-block">
+                <span class="qual-field-name">Event</span>
+                <strong id="qual-event">Crossing Road</strong>
+            </div>
+            <span class="qual-operator" aria-hidden="true">+</span>
+            <div class="qual-context-block">
+                <span class="qual-field-name">Context</span>
+                <strong id="qual-context">Pedestrians crossing in active traffic</strong>
+            </div>
+            <span class="qual-operator qual-operator-arrow" aria-hidden="true">&rarr;</span>
+            <div class="qual-label-block" id="qual-label-block" data-label="abnormal">
+                <span class="qual-field-name">Ground-truth Label</span>
+                <strong id="qual-label">Abnormal</strong>
+            </div>
+        </div>
 
-            <video
-                src="static/videos/test-time.mp4"
-                controls
-                muted
-                playsinline
-                preload="metadata">
+        <div class="qual-media">
+            <video id="qual-video"
+                   src="static/videos/test-time_NA_crossing_road.mp4"
+                   controls muted playsinline preload="metadata"
+                   aria-label="Crossing Road qualitative result">
             </video>
-
-        </article>
-
-        <!-- Train-time Label Shift -->
-        <article class="card-soft qualitative-card">
-
-            <h3>Train-time Label Shift (N + A)</h3>
-
-            <video
-                src="static/videos/train-time.mp4"
-                controls
-                muted
-                playsinline
-                preload="metadata">
-            </video>
-
-        </article>
-
+            <p class="qual-media-error" id="qual-media-error"
+               role="status" hidden>Video unavailable. Check the video file path.</p>
+        </div>
     </div>
 </section>
+
    <!-- 09 CITATION -->
 <!-- CITATION -->
 <section class="section" id="citation">
