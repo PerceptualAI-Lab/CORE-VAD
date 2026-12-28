@@ -278,10 +278,12 @@
     }
 }
 
-/* Video Source */
-#qualitative .qual-source {
-    margin: 8px 0 0;
-    font-size: 0.8rem;
-    color: var(--ink-soft);
-    text-align: right;
+#qualitative .qual-source a {
+    color: var(--blue-700);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+#qualitative .qual-source a:hover {
+    text-decoration: underline;
 }
