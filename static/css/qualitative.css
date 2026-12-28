@@ -277,3 +277,11 @@
         transition: none;
     }
 }
+
+/* Video Source */
+#qualitative .qual-source {
+    margin: 8px 0 0;
+    font-size: 0.8rem;
+    color: var(--ink-soft);
+    text-align: right;
+}
