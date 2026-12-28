@@ -994,33 +994,46 @@
     </p>
 
     <div class="qual-demo">
-        <div class="qual-case-selector" id="qual-case-selector"
-             role="group" aria-label="Select one of six qualitative videos">
-            <button type="button" class="qual-case-btn"
-                    data-case="crossing" aria-pressed="true">
-                Video 1
-            </button>
-            <button type="button" class="qual-case-btn"
-                    data-case="climbing" aria-pressed="false">
-                Video 2
-            </button>
-            <button type="button" class="qual-case-btn"
-                    data-case="throwing" aria-pressed="false">
-                Video 3
-            </button>
-            <button type="button" class="qual-case-btn"
-                    data-case="shooting-normal" aria-pressed="false">
-                Video 4
-            </button>
-            <button type="button" class="qual-case-btn"
-                    data-case="dropping" aria-pressed="false">
-                Video 5
-            </button>
-            <button type="button" class="qual-case-btn"
-                    data-case="shooting-abnormal" aria-pressed="false">
-                Video 6
-            </button>
-        </div>
+<div class="qual-case-selector" id="qual-case-selector"
+     role="group" aria-label="Select a qualitative example">
+
+    <button type="button" class="qual-case-btn"
+            data-case="crossing" aria-pressed="true">
+        Crossing Road
+        <span class="qual-case-label">(Abnormal)</span>
+    </button>
+
+    <button type="button" class="qual-case-btn"
+            data-case="climbing" aria-pressed="false">
+        Climbing
+        <span class="qual-case-label">(Abnormal)</span>
+    </button>
+
+    <button type="button" class="qual-case-btn"
+            data-case="throwing" aria-pressed="false">
+        Throwing
+        <span class="qual-case-label">(Normal)</span>
+    </button>
+
+    <button type="button" class="qual-case-btn"
+            data-case="shooting-normal" aria-pressed="false">
+        Shooting
+        <span class="qual-case-label">(Normal)</span>
+    </button>
+
+    <button type="button" class="qual-case-btn"
+            data-case="shooting-abnormal" aria-pressed="false">
+        Shooting
+        <span class="qual-case-label">(Abnormal)</span>
+    </button>
+
+    <button type="button" class="qual-case-btn"
+            data-case="dropping" aria-pressed="false">
+        Dropping
+        <span class="qual-case-label">(Abnormal)</span>
+    </button>
+
+</div>
 
         <div class="qual-shift-info" aria-live="polite">
             <h4 id="qual-shift-title">Test-time Label Shift
