@@ -820,13 +820,31 @@ footer {
    Citation
    ========================================= */
 
-.citation-placeholder {
+/* =========================================
+   Citation
+   ========================================= */
+
+#citation .bibtex-block {
     background: var(--blue-50);
-    border: 1.5px solid var(--blue-300);
-    border-radius: var(--radius);
-    padding: 24px;
-    font-size: 1.05rem;
+    border: 1px solid var(--blue-500);
+    border-radius: 12px;
+
+    padding: 20px 24px;
+    margin: 20px 0 0;
+
+    color: var(--ink);
+    font-family: monospace;
+    font-size: 0.9rem;
     line-height: 1.8;
-    color: var(--ink-soft);
-    text-align: center;
+
+    text-align: left;
+    white-space: pre-wrap;
+    overflow-wrap: break-word;
+}
+
+#citation .bibtex-block code {
+    font-family: inherit;
+    font-size: inherit;
+    background: transparent;
+    color: inherit;
 }
