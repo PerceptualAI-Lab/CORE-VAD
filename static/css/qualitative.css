@@ -34,19 +34,39 @@
 }
 
 #qualitative .qual-case-btn {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+
     min-width: 0;
+    min-height: 64px;
     cursor: pointer;
-    border: 1px solid var(--blue-300, #b5d4ef);
-    border-radius: 999px;
-    padding: 10px 8px;
-    color: var(--blue-700, #245c90);
+
+    border: 1px solid var(--blue-300);
+    border-radius: 14px;
+
+    padding: 10px 6px;
+    color: var(--blue-700);
     background: #ffffff;
+
     font: inherit;
-    font-size: .96rem;
+    font-size: 0.92rem;
     font-weight: 700;
-    line-height: 1.5;
-    white-space: nowrap;
-    transition: background-color .15s, color .15s, border-color .15s;
+    line-height: 1.4;
+
+    text-align: center;
+    white-space: normal;
+
+    transition: background-color .15s,
+                color .15s,
+                border-color .15s;
+}
+
+#qualitative .qual-case-label {
+    font-size: 0.78rem;
+    font-weight: 500;
 }
 
 #qualitative .qual-case-btn[aria-pressed="true"] {
