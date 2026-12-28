@@ -152,5 +152,10 @@ We thank the authors of [CueBench](https://huggingface.co/datasets/CueBench/CueB
 
 ## 📝 Citation
 ```bibtex
-BibTeX citation will be available soon.
+@article{park2026core,
+  title={CORE-VAD: Context-Aware Video Anomaly Detection Under Label Shift},
+  author={Park, Juhyun and Kim, Giyeol and Eom, Chanho},
+  journal={arXiv preprint arXiv:2612.26062},
+  year={2026}
+}
 ```
