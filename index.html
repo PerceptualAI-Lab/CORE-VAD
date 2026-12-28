@@ -422,7 +422,7 @@
      Quantitative Results
     </h2>
     <h3 class="quantitative-subtitle">
-    WSVAD Performance under Label Shift
+    Label shift evaluation on CueBench
 </h3>
     <p class="quantitative-lead">
     CORE-VAD consistently outperforms existing WSVAD methods under both
@@ -588,6 +588,138 @@
         <p class="caption">
      Table 1. Label shift evaluation on CueBench. N → A and A → N: test-time label shift; N + A: train-time label shift.
     </p>
+        <!-- Table 2: Generalization to public VAD benchmarks -->
+    <h3 class="quantitative-subtitle" style="margin-top: 36px;">
+     Label shift evaluation on VAD Benchmarks
+    </h3>
+    <p class="quantitative-lead">
+     When trained on CueBench, CORE-VAD consistently outperforms existing WSVAD
+     methods across all four public VAD benchmarks under both test-time and
+     train-time label shifts.
+    </p>
+    <div class="table-wrap">
+     <table aria-label="Label shift evaluation on VAD benchmarks">
+      <thead>
+       <tr>
+        <th scope="col" style="text-align: center;">Label Shift</th>
+        <th scope="col" style="text-align: left;">Method</th>
+        <th scope="col">UCF<br/>Shooting</th>
+        <th scope="col">XD<br/>Shooting</th>
+        <th scope="col">LAD<br/>Dropping</th>
+        <th scope="col">TAD<br/>Crossing Road</th>
+       </tr>
+      </thead>
+      <tbody>
+       <tr>
+        <th scope="rowgroup" rowspan="7" style="text-align: center; vertical-align: middle;">Test-time<br/>(N → A)</th>
+        <td style="text-align: left;">DeepMIL (2018)</td>
+        <td>62.41</td>
+        <td>65.73</td>
+        <td>60.18</td>
+        <td>56.87</td>
+       </tr>
+       <tr>
+        <td style="text-align: left;">RTFM (2021)</td>
+        <td>63.58</td>
+        <td>66.64</td>
+        <td>60.91</td>
+        <td>57.96</td>
+       </tr>
+       <tr>
+        <td style="text-align: left;">UMIL (2023)</td>
+        <td>67.14</td>
+        <td>69.21</td>
+        <td>62.83</td>
+        <td>61.72</td>
+       </tr>
+       <tr>
+        <td style="text-align: left;">VadCLIP (2024)</td>
+        <td>71.26</td>
+        <td>72.88</td>
+        <td>66.02</td>
+        <td>65.91</td>
+       </tr>
+       <tr>
+        <td style="text-align: left;">DSANet (2026)</td>
+        <td>72.63</td>
+        <td>74.07</td>
+        <td>67.48</td>
+        <td>67.19</td>
+       </tr>
+       <tr>
+        <td style="text-align: left;">CORE-VAD w/o CA-MIL</td>
+        <td>75.91</td>
+        <td>78.16</td>
+        <td>71.75</td>
+        <td>70.33</td>
+       </tr>
+       <tr class="ours">
+        <td style="text-align: left;">CORE-VAD</td>
+        <td>79.29</td>
+        <td>80.96</td>
+        <td>74.02</td>
+        <td>73.94</td>
+       </tr>
+      </tbody>
+      <tbody style="border-top: 2px solid var(--blue-300, #b5d4ef);">
+       <tr>
+        <th scope="rowgroup" rowspan="7" style="text-align: center; vertical-align: middle;">Train-time<br/>(N + A)</th>
+        <td style="text-align: left;">DeepMIL (2018)</td>
+        <td>66.08</td>
+        <td>69.01</td>
+        <td>66.54</td>
+        <td>60.06</td>
+       </tr>
+       <tr>
+        <td style="text-align: left;">RTFM (2021)</td>
+        <td>66.92</td>
+        <td>69.97</td>
+        <td>66.90</td>
+        <td>61.11</td>
+       </tr>
+       <tr>
+        <td style="text-align: left;">UMIL (2023)</td>
+        <td>70.33</td>
+        <td>71.64</td>
+        <td>68.27</td>
+        <td>64.67</td>
+       </tr>
+       <tr>
+        <td style="text-align: left;">VadCLIP (2024)</td>
+        <td>75.19</td>
+        <td>76.84</td>
+        <td>73.01</td>
+        <td>69.77</td>
+       </tr>
+       <tr>
+        <td style="text-align: left;">DSANet (2026)</td>
+        <td>75.28</td>
+        <td>76.90</td>
+        <td>73.48</td>
+        <td>70.83</td>
+       </tr>
+       <tr>
+        <td style="text-align: left;">CORE-VAD w/o CA-MIL</td>
+        <td>79.17</td>
+        <td>81.02</td>
+        <td>77.75</td>
+        <td>74.00</td>
+       </tr>
+       <tr class="ours">
+        <td style="text-align: left;">CORE-VAD</td>
+        <td>83.30</td>
+        <td>85.16</td>
+        <td>81.22</td>
+        <td>80.81</td>
+       </tr>
+      </tbody>
+     </table>
+    </div>
+    <p class="caption">
+     Table 2. Label shift evaluation on VAD benchmarks. We report AUC (%).
+     CORE-VAD w/o CA-MIL denotes CORE-VAD without CA-MIL.
+    </p>
+
    </section>
    <!-- 07 ABLATION -->
    <section class="section" id="ablation">
