@@ -8,6 +8,7 @@
     const examples = [
     {
         "id": "crossing",
+        "takeaway": "VadCLIP stays near zero. CORE-VAD rises when people cross in front of the car.",
         "event": "Crossing Road",
         "context": "in active traffic",
         "label": "abnormal",
@@ -16,6 +17,7 @@
     },
     {
         "id": "climbing",
+        "takeaway": "VadCLIP stays at zero. CORE-VAD flags the climber.",
         "event": "Climbing",
         "context": "on a high-rise building exterior",
         "label": "abnormal",
@@ -24,14 +26,17 @@
     },
     {
         "id": "throwing",
+        "takeaway": "VadCLIP raises a false alarm. CORE-VAD stays near zero.",
         "event": "Throwing Objects",
         "context": "at a football match (plush toys)",
         "label": "normal",
         "shift": "Test-time Label Shift\n(Train-time only Abnormal → Test-time Normal)",
-        "src": "test-time_AN_throwing.mp4"
+        "src": "test-time_AN_throwing.mp4",
+        "end": 29.8 // Loop before the broadcaster's closing logo.
     },
     {
         "id": "shooting-normal",
+        "takeaway": "VadCLIP raises a false alarm. CORE-VAD stays at zero.",
         "event": "Shooting",
         "context": "at an outdoor shooting range",
         "label": "normal",
@@ -40,6 +45,7 @@
     },
     {
         "id": "dropping",
+        "takeaway": "VadCLIP stays at zero. CORE-VAD peaks at the drop.",
         "event": "Dropping",
         "context": "from a height above crowded stadium stands",
         "label": "abnormal",
@@ -48,6 +54,7 @@
     },
     {
         "id": "shooting-abnormal",
+        "takeaway": "VadCLIP stays low. CORE-VAD rises during the shooting.",
         "event": "Shooting",
         "context": "on a public street",
         "label": "abnormal",
@@ -67,11 +74,52 @@
     const eventText = demo.querySelector("#qual-event");
     const contextText = demo.querySelector("#qual-context");
     const labelText = demo.querySelector("#qual-label");
+    const takeawayText = demo.querySelector("#qual-takeaway");
     const labelBlock = demo.querySelector("#qual-label-block");
     const errorText = demo.querySelector("#qual-media-error");
     const videoButtons = [...demo.querySelectorAll("[data-case]")];
 
     let activeCase = null;
+    let clipEnd = Infinity;
+    let inView = false;
+    let pausedByUser = false;
+    let pausedByScript = false;
+
+    // Autoplay (muted) while the player is on screen, unless the visitor paused it.
+    const autoplayAllowed =
+        !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+    function playMuted() {
+        video.muted = true;
+        const play = video.play();
+        if (play && typeof play.catch === "function") play.catch(() => {});
+    }
+
+    function pauseByScript() {
+        if (video.paused) return;
+        pausedByScript = true;
+        video.pause();
+    }
+
+    video.addEventListener("pause", () => {
+        if (!pausedByScript) pausedByUser = true;
+        pausedByScript = false;
+    });
+    video.addEventListener("play", () => {
+        pausedByUser = false;
+        pausedByScript = false;
+    });
+    video.addEventListener("timeupdate", () => {
+        if (video.currentTime >= clipEnd) video.currentTime = 0;
+    });
+
+    if (autoplayAllowed && "IntersectionObserver" in window) {
+        new IntersectionObserver(entries => {
+            inView = entries[entries.length - 1].isIntersecting;
+            if (!inView) pauseByScript();
+            else if (!pausedByUser) playMuted();
+        }, { threshold: 0.4 }).observe(video);
+    }
 
     function selectCase(caseId, autoplay = false) {
         const item = examples.find(example => example.id === caseId);
@@ -86,9 +134,11 @@
         contextText.textContent = item.context;
         labelText.textContent = item.label === "normal" ? "Normal" : "Abnormal";
         labelBlock.dataset.label = item.label;
+        takeawayText.textContent = item.takeaway;
 
         if (activeCase !== item.id) {
-            video.pause();
+            pauseByScript();
+            clipEnd = item.end || Infinity;
             errorText.hidden = true;
             video.setAttribute("src", "static/videos/" + item.src);
             video.setAttribute("aria-label", item.event + " qualitative result, " + item.label);
@@ -97,11 +147,7 @@
 
         activeCase = item.id;
 
-        if (autoplay) {
-            video.muted = true;
-            const play = video.play();
-            if (play && typeof play.catch === "function") play.catch(() => {});
-        }
+        if (autoplay) playMuted();
     }
 
     videoButtons.forEach(button => {
@@ -115,6 +161,6 @@
         errorText.hidden = true;
     });
 
-    // Load Video 1 without autoplay.
+    // Load the first example; it starts when scrolled into view.
     selectCase("crossing");
 })();

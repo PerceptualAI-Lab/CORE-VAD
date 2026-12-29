@@ -4,6 +4,12 @@
   <meta charset="utf-8"/>
   <meta content="width=device-width, initial-scale=1" name="viewport"/>
   <meta content="CORE-VAD: Context-Aware Video Anomaly Detection under Label Shift (AAAI 2027)" name="description"/>
+  <meta property="og:type" content="website"/>
+  <meta property="og:title" content="CORE-VAD: Context-Aware Video Anomaly Detection under Label Shift (AAAI 2027)"/>
+  <meta property="og:description" content="The same event can be normal or abnormal depending on its context. CORE-VAD uses a frozen MLLM as a discriminative encoder and a Context-Aware MIL loss to detect anomalies under label shift."/>
+  <meta property="og:url" content="https://perceptualai-lab.github.io/CORE-VAD/"/>
+  <meta property="og:image" content="https://perceptualai-lab.github.io/CORE-VAD/static/images/og-image.png"/>
+  <meta name="twitter:card" content="summary_large_image"/>
   <title>
    CORE-VAD | AAAI 2027
   </title>
@@ -18,6 +24,7 @@
     <link href="static/css/theme.css" rel="stylesheet"/>
     <link href="static/css/framework.css" rel="stylesheet"/>
     <link href="static/css/qualitative.css" rel="stylesheet"/>
+    <link href="static/css/page.css" rel="stylesheet"/>
 
     <!-- MathJax -->
 <script>
@@ -102,59 +109,109 @@
    </div>
   </header>
   <main class="container">
-   <!-- 02 OVERVIEW -->
-   <section class="section" id="overview">
-    <h2 class="section-title">
-     Overview
-    </h2>
-    <div class="tldr-box">
-    <strong class="tldr-title">
-        TL;DR
-    </strong>
-     <br>
-      CORE-VAD tackles <strong>context-dependent label shifts</strong> in weakly supervised video anomaly detection by using a frozen <strong>MLLM as a discriminative encoder</strong> and explicitly supervising missed abnormal snippets with <strong>Context-Aware MIL (CA-MIL)</strong> Loss.
-    </div>
-    <br>
-    
-    <div data-video="static/videos/overview.mp4">
-        <video controls="" hidden="" playsinline="" preload="metadata">
-        </video>
-        <div class="media-placeholder media-fallback">
-            <div>
-                <strong>
-                    Overview video
-                </strong>
-                Coming soon.
+<!-- 1. DEMO: the first thing a visitor sees -->
+<section class="section section-demo" id="qualitative">
+    <h2 class="hook">Same event, different context, different label.</h2>
+    <p class="hook-sub">Pick an event and watch the anomaly score follow the video.</p>
+    <div class="qual-demo">
+        <div class="qual-case-selector" id="qual-case-selector"
+     role="group" aria-label="Select a qualitative example">
+
+    <button type="button" class="qual-case-btn"
+            data-case="crossing" aria-pressed="true">
+        Crossing Road
+        <span class="qual-case-label">(Abnormal)</span>
+    </button>
+
+    <button type="button" class="qual-case-btn"
+            data-case="climbing" aria-pressed="false">
+        Climbing
+        <span class="qual-case-label">(Abnormal)</span>
+    </button>
+
+    <button type="button" class="qual-case-btn"
+            data-case="throwing" aria-pressed="false">
+        Throwing
+        <span class="qual-case-label">(Normal)</span>
+    </button>
+
+    <button type="button" class="qual-case-btn"
+            data-case="shooting-normal" aria-pressed="false">
+        Shooting
+        <span class="qual-case-label">(Normal)</span>
+    </button>
+
+    <button type="button" class="qual-case-btn"
+            data-case="shooting-abnormal" aria-pressed="false">
+        Shooting
+        <span class="qual-case-label">(Abnormal)</span>
+    </button>
+
+    <button type="button" class="qual-case-btn"
+            data-case="dropping" aria-pressed="false">
+        Dropping
+        <span class="qual-case-label">(Abnormal)</span>
+    </button>
+
+</div>
+        <div class="demo-grid">
+            <div class="qual-media">
+            <video id="qual-video"
+                   src="static/videos/test-time_NA_crossing_road.mp4"
+                   controls muted loop playsinline preload="metadata"
+                   aria-label="Crossing Road qualitative result">
+            </video>
+            <p class="qual-media-error" id="qual-media-error"
+               role="status" hidden>Video unavailable. Check the video file path.</p>
+        </div>
+            <div class="demo-info">
+                <div class="qual-shift-info" aria-live="polite">
+            <h4 id="qual-shift-title">Test-time Label Shift
+(Train-time only Normal &rarr; Test-time Abnormal)</h4>
+        </div>
+                <!-- Event + Context → Label, above the selected video -->
+        <div class="qual-context-summary" aria-live="polite" aria-label="Event, context, and label">
+            <div class="qual-context-block">
+                <span class="qual-field-name">Event</span>
+                <strong id="qual-event">Crossing Road</strong>
+            </div>
+            <span class="qual-operator" aria-hidden="true">+</span>
+            <div class="qual-context-block">
+                <span class="qual-field-name">Context</span>
+                <strong id="qual-context">in active traffic</strong>
+            </div>
+            <span class="qual-operator qual-operator-arrow" aria-hidden="true">&rarr;</span>
+            <div class="qual-label-block" id="qual-label-block" data-label="abnormal">
+                <span class="qual-field-name">Label</span>
+                <strong id="qual-label">Abnormal</strong>
+            </div>
+        </div>
+                <p class="qual-takeaway" id="qual-takeaway" aria-live="polite"></p>
             </div>
         </div>
     </div>
-    <details class="abstract-disclosure">
-     <summary>Abstract</summary>
-     <div class="abstract-content">
-      <p>Weakly Supervised Video Anomaly Detection (WSVAD) learns snippet-level anomaly detection from video-level labels and has achieved strong performance when the association between an event and its anomaly label remains stable. However, in real-world scenarios, the same event can be normal or abnormal depending on its context, leading to test-time and train-time label shifts that conventional MIL-based methods struggle to handle. We propose CORE-VAD, a context-aware WSVAD framework that leverages a pre-trained multimodal large language model (MLLM) as a discriminative encoder to capture contextual differences of the same event. To reduce computational overhead, CORE-VAD incorporates parameter-free token pruning that removes temporally redundant and anomaly-irrelevant visual tokens. We further introduce Cumulative Deviation and a Context-Aware MIL (CA-MIL) loss to explicitly supervise context-dependent abnormal snippets that can be missed by the standard MIL loss. Extensive experiments on multiple VAD benchmarks demonstrate that CORE-VAD effectively addresses both test-time and train-time label shifts while maintaining computational efficiency.</p>
-     </div>
-    </details>
-   </section>
+    <p class="qual-source">
+    Video source:
+    <a href="https://huggingface.co/datasets/CueBench/CueBench"
+       target="_blank" rel="noopener noreferrer">CueBench</a>,
+    <a href="https://github.com/ktr-hubrt/WSAL"
+       target="_blank" rel="noopener noreferrer">TAD</a> (Crossing Road)
+</p>
+</section>
 
-   <!-- MOTIVATION -->
-<!-- MOTIVATION -->
+<!-- 2. KEY NUMBERS: at most three -->
+<section class="section" id="numbers">
+    <div class="grid3 stats">
+        <div class="stat"><strong>+13.06<small>%p</small></strong><b>higher AUC</b><p>67.09 to 80.15 against the best prior method, under train-time label shift</p></div>
+        <div class="stat"><strong>2.7<small>&times;</small></strong><b>fewer false alarms</b><p>FPR@0.5 from 17.87 to 6.68 when an abnormal event becomes normal at test time</p></div>
+        <div class="stat"><strong>61<small>%</small></strong><b>less compute</b><p>2007.5 to 784.1 GFLOPs with 25% of the visual tokens, for 1.06%p lower AUC</p></div>
+    </div>
+</section>
+
+<!-- 3. PROBLEM: one sentence and one figure -->
 <section class="section" id="motivation">
-    <h2 class="section-title">Motivation</h2>
-
-    <!-- Label Shift in VAD -->
-    <h3 class="motivation-subtitle">
-        Label Shift in VAD
-    </h3>
-
-    <p class="motivation-lead">
-        <strong>The same event can be normal or abnormal depending on its context.</strong>
-        <br>
-        For example, fighting may be abnormal in a public space but normal in a boxing gym.
-        This context-dependent ambiguity leads to two types of label shift in video anomaly detection:
-        <strong>test-time label shift</strong> and
-        <strong>train-time label shift</strong>.
-    </p>
-
+    <h2 class="section-title">Problem</h2>
+    <p class="lead">Fighting is abnormal in a park but normal in a boxing gym. We identify this label shift, which existing MIL-based methods struggle with.</p>
     <div class="grid2 motivation-grid">
 
         <article class="card-soft motivation-card">
@@ -164,12 +221,8 @@
                  alt="Test-time label shift"
                  loading="lazy"/>
 
-            <p>
-                The label of the same event changes from training to test time.
-                A model relying on the label observed during training may
-                misclassify the event in a new context.
-            </p>
-        </article>
+            
+        <p>In training, the event has one label. At test time, a new context flips it.</p></article>
 
         <article class="card-soft motivation-card">
             <h3>Train-time Label Shift</h3>
@@ -178,136 +231,26 @@
                  alt="Train-time label shift"
                  loading="lazy"/>
 
-            <p>
-                The same event has conflicting anomaly labels within
-                the training set, making it difficult to distinguish
-                normal and abnormal snippets based solely on the event.
-            </p>
-        </article>
+            
+        <p>The same event carries both labels in the training set, depending on context.</p></article>
 
     </div>
-
-    <!-- Weakly Supervised VAD under Label Shift -->
-    <h3 class="motivation-subtitle">
-        Weakly Supervised VAD under Label Shift
-    </h3>
-
-    <p class="motivation-lead">
-        Under train-time label shift, standard Multiple Instance
-        Learning (MIL) may assign low anomaly scores to
-        context-dependent abnormal snippets.
-        Consequently, these snippets are excluded from top-k selection,
-        leading to <strong>missing supervision</strong>.
-    </p>
-
-    <figure class="figure-card motivation-figure">
-
-        <img src="static/images/fig1-motivation.png"
-             alt="Supervision missing under standard MIL"
-             loading="lazy"/>
-
-        <figcaption>
-            <strong>Figure 1.</strong>
-            (a) Standard MIL can exclude true abnormal snippets
-            from top-k selection.
-            (b) On CueBench, the supervision missing rate remains
-            high with MIL, while CA-MIL steadily reduces it.
-        </figcaption>
-
-    </figure>
-
 </section>
 
-   <!-- 03 CONTRIBUTIONS -->
-
-<section class="section" id="contributions">
-    <h2 class="section-title">Key Contributions</h2>
-
-    <div class="grid3">
-
-    <article class="card-soft contribution-card">
-        <span class="number">01</span>
-        <h3>Label Shifts in WSVAD</h3>
-        <p>
-            We identify <strong>test-time</strong> and <strong>train-time label shifts</strong>
-            arising from context-dependent abnormality and reveal
-            their challenges for conventional WSVAD.
-        </p>
-    </article>
-
-    <article class="card-soft contribution-card">
-        <span class="number">02</span>
-        <h3>Discriminative MLLM Encoder</h3>
-        <p>
-            We leverage a pre-trained <strong>MLLM as a discriminative VAD encoder</strong>,
-            with parameter-free token pruning for efficient
-            context-aware representation extraction.
-        </p>
-    </article>
-
-    <article class="card-soft contribution-card">
-        <span class="number">03</span>
-        <h3>Context-Aware MIL Loss</h3>
-        <p>
-            We introduce <strong>Cumulative Deviation (CD)</strong>
-            and <strong>CA-MIL loss</strong> to explicitly supervise
-            context-dependent abnormal snippets overlooked
-            by standard MIL.
-        </p>
-    </article>
-
-</div>
-</section>
-
-   <!-- 04 MLLM ANALYSIS -->
-<!-- OBSERVATION -->
-<section class="section" id="mllm-analysis">
-    <h2 class="section-title">Observation</h2>
-
-    <h3 class="observation-subtitle">
-        MLLM as a Discriminative Encoder
-    </h3>
-
-    <p class="observation-lead">
-    We investigate the discriminative capability of pre-trained MLLMs using the silhouette score.
-    As shown in <strong>Fig. 2(a)</strong>, deeper LM layers exhibit better separability between normal and abnormal snippets across four VAD benchmarks.
-    Furthermore, <strong>Fig. 2(b)</strong> shows that last-layer MLLM representations better distinguish normal and abnormal contexts of the same event on CueBench than I3D and CLIP features.
-    These findings motivate the use of <strong>MLLMs as discriminative VAD encoders.</strong>
-</p>
-
-
-<figure class="figure-card observation-figure">
-
-    <div class="observation-grid">
-
-        <div class="observation-panel">
-            <img src="static/images/fig2_a.svg"
-                 alt="Layer-wise silhouette scores"
-                 loading="lazy">
-            <span class="panel-label">(a)</span>
-        </div>
-
-        <div class="observation-panel">
-            <img src="static/images/fig2_b.svg"
-                 alt="Context-dependent backbone comparison"
-                 loading="lazy">
-            <span class="panel-label">(b)</span>
-        </div>
-
+<!-- 4. METHOD: one figure and three short points -->
+<section class="section" id="method">
+    <h2 class="section-title">Method</h2>
+    <figure class="figure-card"><img src="static/images/framework.svg" alt="CORE-VAD framework and Cumulative Deviation" loading="lazy"/></figure>
+    <div class="grid3 points">
+        <div><h3>Read the context</h3><p>A frozen multimodal LLM encodes each snippet in a single forward pass.</p></div>
+        <div><h3>Keep what matters</h3><p>Parameter-free pruning drops redundant and anomaly-irrelevant visual tokens.</p></div>
+        <div><h3>Catch what MIL misses</h3><p>Cumulative Deviation finds overlooked abnormal snippets, and the CA-MIL loss supervises them.</p></div>
     </div>
-
-    <figcaption>
-        <strong>Figure 2.</strong>
-        Layer-wise representation separability and
-        context-dependent backbone comparison.
-    </figcaption>
-
-</figure>
-</section>
-
-<!-- FRAMEWORK -->
-<section class="section" id="framework">
-    <h2 class="section-title">Framework Overview</h2>
+    <details class="abstract-disclosure more">
+<summary>Step-by-step method and equations</summary>
+<div class="more-body">
+<div id="framework">
+    
 
     <!-- Step Buttons -->
     <div class="steps" role="group" aria-label="Framework steps">
@@ -414,15 +357,108 @@
 
     </div>
 
+</div>
+</div>
+</details>
+
+    <details class="abstract-disclosure more">
+<summary>Why standard MIL fails, and why an MLLM encoder helps</summary>
+<div class="more-body">
+<div id="analysis"><h3 class="motivation-subtitle">
+        Weakly Supervised VAD under Label Shift
+    </h3>
+
+    <p class="motivation-lead">
+        Under train-time label shift, standard Multiple Instance
+        Learning (MIL) may assign low anomaly scores to
+        context-dependent abnormal snippets.
+        Consequently, these snippets are excluded from top-k selection,
+        leading to <strong>missing supervision</strong>.
+    </p>
+
+    <figure class="figure-card motivation-figure">
+
+        <img src="static/images/fig1-motivation.png"
+             alt="Supervision missing under standard MIL"
+             loading="lazy"/>
+
+        <figcaption>
+            <strong>Figure 1.</strong>
+            (a) Standard MIL can exclude true abnormal snippets
+            from top-k selection.
+            (b) On CueBench, the supervision missing rate remains
+            high with MIL, while CA-MIL steadily reduces it.
+        </figcaption>
+
+    </figure>
+    
+
+    <h3 class="observation-subtitle">
+        MLLM as a Discriminative Encoder
+    </h3>
+
+    <p class="observation-lead">
+    We investigate the discriminative capability of pre-trained MLLMs using the silhouette score.
+    As shown in <strong>Fig. 2(a)</strong>, deeper LM layers exhibit better separability between normal and abnormal snippets across four VAD benchmarks.
+    Furthermore, <strong>Fig. 2(b)</strong> shows that last-layer MLLM representations better distinguish normal and abnormal contexts of the same event on CueBench than I3D and CLIP features.
+    These findings motivate the use of <strong>MLLMs as discriminative VAD encoders.</strong>
+</p>
+
+
+<figure class="figure-card observation-figure">
+
+    <div class="observation-grid">
+
+        <div class="observation-panel">
+            <img src="static/images/fig2_a.svg"
+                 alt="Layer-wise silhouette scores"
+                 loading="lazy">
+            <span class="panel-label">(a)</span>
+        </div>
+
+        <div class="observation-panel">
+            <img src="static/images/fig2_b.svg"
+                 alt="Context-dependent backbone comparison"
+                 loading="lazy">
+            <span class="panel-label">(b)</span>
+        </div>
+
+    </div>
+
+    <figcaption>
+        <strong>Figure 2.</strong>
+        Layer-wise representation separability and
+        context-dependent backbone comparison.
+    </figcaption>
+
+</figure>
+</div>
+</div>
+</details>
+
 </section>
 
-   <!-- 06 QUANTITATIVE -->
-   <section class="section" id="quantitative">
-    <h2 class="section-title">
-     Quantitative Results
-    </h2>
+<!-- 5. RESULTS: one chart, tables folded -->
+<section class="section" id="results">
+    <h2 class="section-title">Results</h2>
+    <p class="lead">AUC (%) on CueBench under train-time label shift. Higher is better.</p>
+    <div class="bars">
+<div class="bar"><span class="bar-name">DeepMIL</span><span class="bar-track"><span class="bar-fill" style="width:54.01%"></span></span><span class="bar-value">54.01</span></div>
+<div class="bar"><span class="bar-name">RTFM</span><span class="bar-track"><span class="bar-fill" style="width:54.34%"></span></span><span class="bar-value">54.34</span></div>
+<div class="bar"><span class="bar-name">MGFN</span><span class="bar-track"><span class="bar-fill" style="width:59.46%"></span></span><span class="bar-value">59.46</span></div>
+<div class="bar"><span class="bar-name">UMIL</span><span class="bar-track"><span class="bar-fill" style="width:60.71%"></span></span><span class="bar-value">60.71</span></div>
+<div class="bar"><span class="bar-name">Holmes-VAU</span><span class="bar-track"><span class="bar-fill" style="width:65.76%"></span></span><span class="bar-value">65.76</span></div>
+<div class="bar"><span class="bar-name">VadCLIP</span><span class="bar-track"><span class="bar-fill" style="width:66.54%"></span></span><span class="bar-value">66.54</span></div>
+<div class="bar"><span class="bar-name">DSANet</span><span class="bar-track"><span class="bar-fill" style="width:67.09%"></span></span><span class="bar-value">67.09</span></div>
+<div class="bar bar-ours"><span class="bar-name">CORE-VAD</span><span class="bar-track"><span class="bar-fill" style="width:80.15%"></span></span><span class="bar-value">80.15</span></div>
+    </div>
+    <details class="abstract-disclosure more">
+<summary>All tables: CueBench, four public benchmarks, ablations</summary>
+<div class="more-body">
+<div id="quantitative">
+    
     <h3 class="quantitative-subtitle">
-    Label shift evaluation on CueBench
+    Label Shift Evaluation on CueBench
 </h3>
     <p class="quantitative-lead">
     CORE-VAD consistently outperforms existing WSVAD methods under both
@@ -486,7 +522,7 @@
        </tr>
        <tr>
         <td>
-         MGFN (2023a)
+         MGFN (2023)
         </td>
         <td>
          52.36
@@ -528,7 +564,7 @@
        </tr>
        <tr>
         <td>
-         Holmes-VAU (2025b)
+         Holmes-VAU (2025)
         </td>
         <td>
          59.17
@@ -590,7 +626,7 @@
     </p>
         <!-- Table 2: Generalization to public VAD benchmarks -->
     <h3 class="quantitative-subtitle" style="margin-top: 36px;">
-     Label shift evaluation on VAD Benchmarks
+     Label Shift Evaluation on VAD Benchmarks
     </h3>
     <p class="quantitative-lead">
      When trained on CueBench, CORE-VAD consistently outperforms existing WSVAD
@@ -720,12 +756,8 @@
      CORE-VAD w/o CA-MIL denotes CORE-VAD without CA-MIL.
     </p>
 
-   </section>
-   <!-- 07 ABLATION -->
-   <section class="section" id="ablation">
-    <h2 class="section-title">
-     Ablation Study
-    </h2>
+   </div><div id="ablation">
+    
     <h3 class="ablation-subtitle">
     Effect of CA-MIL
 </h3>
@@ -982,113 +1014,50 @@
     </p><p class="caption">
      Table 4. Effect of token pruning on computational efficiency and label-shift performance on CueBench.
     </p>
-   </section>
-<!-- QUALITATIVE RESULTS -->
-<section class="section" id="qualitative">
-    <h2 class="section-title">Qualitative Results</h2>
-
-    <h3 class="qualitative-subtitle">VAD Results under Label Shift</h3>
-    <p class="qualitative-lead">
-        The same event can be normal or abnormal depending on its context.
-        <br> Select a video to compare the context-aware predictions of CORE-VAD with VadCLIP.
-    </p>
-
-    <div class="qual-demo">
-<div class="qual-case-selector" id="qual-case-selector"
-     role="group" aria-label="Select a qualitative example">
-
-    <button type="button" class="qual-case-btn"
-            data-case="crossing" aria-pressed="true">
-        Crossing Road
-        <span class="qual-case-label">(Abnormal)</span>
-    </button>
-
-    <button type="button" class="qual-case-btn"
-            data-case="climbing" aria-pressed="false">
-        Climbing
-        <span class="qual-case-label">(Abnormal)</span>
-    </button>
-
-    <button type="button" class="qual-case-btn"
-            data-case="throwing" aria-pressed="false">
-        Throwing
-        <span class="qual-case-label">(Normal)</span>
-    </button>
-
-    <button type="button" class="qual-case-btn"
-            data-case="shooting-normal" aria-pressed="false">
-        Shooting
-        <span class="qual-case-label">(Normal)</span>
-    </button>
-
-    <button type="button" class="qual-case-btn"
-            data-case="shooting-abnormal" aria-pressed="false">
-        Shooting
-        <span class="qual-case-label">(Abnormal)</span>
-    </button>
-
-    <button type="button" class="qual-case-btn"
-            data-case="dropping" aria-pressed="false">
-        Dropping
-        <span class="qual-case-label">(Abnormal)</span>
-    </button>
-
+   </div>
 </div>
+</details>
 
-        <div class="qual-shift-info" aria-live="polite">
-            <h4 id="qual-shift-title">Test-time Label Shift
-(Train-time only Normal &rarr; Test-time Abnormal)</h4>
-        </div>
-
-        <!-- Event + Context → Label, above the selected video -->
-        <div class="qual-context-summary" aria-live="polite" aria-label="Event, context, and label">
-            <div class="qual-context-block">
-                <span class="qual-field-name">Event</span>
-                <strong id="qual-event">Crossing Road</strong>
-            </div>
-            <span class="qual-operator" aria-hidden="true">+</span>
-            <div class="qual-context-block">
-                <span class="qual-field-name">Context</span>
-                <strong id="qual-context">in active traffic</strong>
-            </div>
-            <span class="qual-operator qual-operator-arrow" aria-hidden="true">&rarr;</span>
-            <div class="qual-label-block" id="qual-label-block" data-label="abnormal">
-                <span class="qual-field-name">Label</span>
-                <strong id="qual-label">Abnormal</strong>
-            </div>
-        </div>
-
-        <div class="qual-media">
-            <video id="qual-video"
-                   src="static/videos/test-time_NA_crossing_road.mp4"
-                   controls muted playsinline preload="metadata"
-                   aria-label="Crossing Road qualitative result">
-            </video>
-            <p class="qual-media-error" id="qual-media-error"
-               role="status" hidden>Video unavailable. Check the video file path.</p>
-        </div>
-    </div>
-<p class="qual-source">
-    Video source:
-    <a href="https://huggingface.co/datasets/CueBench/CueBench"
-       target="_blank" rel="noopener noreferrer">CueBench</a>
-</p>
 </section>
 
-   <!-- 09 CITATION -->
-   <!-- CITATION -->
-   <section class="section" id="citation">
-       <h2 class="section-title">Citation</h2>
+<!-- 6. OVERVIEW VIDEO -->
+<section class="section" id="overview">
+    <h2 class="section-title">Two-minute Overview</h2>
+    <div data-video="static/videos/overview.mp4">
+        <video controls="" hidden="" playsinline="" preload="metadata">
+        </video>
+        <div class="media-placeholder media-fallback">
+            <div>
+                <strong>
+                    Overview video
+                </strong>
+                Coming soon.
+            </div>
+        </div>
+    </div>
+    <details class="abstract-disclosure">
+     <summary>Abstract</summary>
+     <div class="abstract-content">
+      <p>Weakly Supervised Video Anomaly Detection (WSVAD) learns snippet-level anomaly detection from video-level labels and has achieved strong performance when the association between an event and its anomaly label remains stable. However, in real-world scenarios, the same event can be normal or abnormal depending on its context, leading to test-time and train-time label shifts that conventional MIL-based methods struggle to handle. We propose CORE-VAD, a context-aware WSVAD framework that leverages a pre-trained multimodal large language model (MLLM) as a discriminative encoder to capture contextual differences of the same event. To reduce computational overhead, CORE-VAD incorporates parameter-free token pruning that removes temporally redundant and anomaly-irrelevant visual tokens. We further introduce Cumulative Deviation and a Context-Aware MIL (CA-MIL) loss to explicitly supervise context-dependent abnormal snippets that can be missed by the standard MIL loss. Extensive experiments on multiple VAD benchmarks demonstrate that CORE-VAD effectively addresses both test-time and train-time label shifts while maintaining computational efficiency.</p>
+     </div>
+    </details>
+</section>
+
+<!-- 7. CITATION -->
+<section class="section" id="citation">
+    <h2 class="section-title">Citation</h2>
+    
+       
    
        <pre class="bibtex-block"><code>@article{park2026core,
-     title={CORE-VAD: Context-Aware Video Anomaly Detection Under Label Shift},
-     author={Park, Juhyun and Kim, Giyeol and Eom, Chanho},
-     journal={arXiv preprint arXiv:2612.26062},
-     year={2026}
-   }</code></pre>
-   </section>
-      
-  </main>
+  title={CORE-VAD: Context-Aware Video Anomaly Detection Under Label Shift},
+  author={Park, Juhyun and Kim, Giyeol and Eom, Chanho},
+  journal={arXiv preprint arXiv:2612.26062},
+  year={2026}
+}</code></pre>
+   
+</section>
+</main>
   <footer>
    CORE-VAD 
    <br>
